@@ -12,7 +12,7 @@ class Tarif(ABC):
 
 class TarifMotor(Tarif):
     def __init__(self):
-        super().__init__(nama_moda="Motor", tarif_dasar=5000, tarif_per_km=2500)
+        super().__init__(nama_moda="Motor", tarif_dasar=5000, tarif_per_km=2200)
 
     def hitung(self, jarak_km: float) -> float:
         return self.tarif_dasar + (self.tarif_per_km * jarak_km)
