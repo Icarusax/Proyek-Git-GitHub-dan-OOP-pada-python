@@ -1,0 +1,1 @@
+misalnya jalan tengah antara 2500/km dari fitur/tarif-versi-a dan 1800/km dari fitur/tarif-versi-b
